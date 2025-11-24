@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vtrip, Welcome to Hyderabad</title>
+    <style>
+        .main{
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(141, 153, 153);
+            border-radius: 10px;
+            margin: 10px;
+        }
+        .charminar img{
+            border-radius: 30px;
+            padding:30px 0px 30px 10px; 
+            /* box-shadow: 2px 2px 10px rgb(17, 17, 15); */
+
+         }
+        /* .charminar img:hover{
+            transform: scale(1.3);
+            transition-duration:2s ;
+        }  */
+        h1{
+            /* margin: 50px 00px 20px ; */
+            padding: 20px 100px ;
+        }
+        ul{
+            padding: 5px 100px 0px 10px ;
+        }
+        button{
+            border-radius: 5px;
+            /* background-color: rgb(32, 34, 30); */
+            
+        }
+        .image-grid{
+           display: flex;
+           justify-content: space-between;
+           gap: 10px;
+           /* border: solid burlywood; */
+
+        }
+        .image-grid img:hover{
+            transform: scale(1.2);
+            transition-duration:1s;
+        }
+        .info{
+            display: flex;
+            /* flex-direction: column; */
+            justify-content: space-between;
+            /* border: solid; */
+            gap: 100px;
+        }
+        .home img{
+            width: 300px;
+            padding: 10px 100px 10px ;
+            border-radius: 0px;
+            /* box-shadow: 2px 2px 10px black; */
+            /* border-radius: 10px; */
+
+
+        }
+        .home img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+        }
+        #con p{
+            padding: 10px 30px ;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 18px;
+        }
+        .h h1{
+            text-align: center;
+            background-color: rgb(200, 120, 120);
+            border-radius: 30px;
+            margin: 0px 00px 0px 00px;
+            border: dotted rgb(158, 116, 116);
+        }
+        #map{
+            font-size: 30px;
+            margin: 30px 0px 0px 100px;
+        }
+        #port{
+            display: flex;
+            justify-content: space-between;
+            /* gap: 50px; */
+        }
+        .list ul{
+            font-size: 30px;
+            border: solid rgb(19, 15, 15);
+            padding: 10px 40px 10px 40px;
+            margin-left: 200px;
+            border-radius: 20px;
+            font-weight: 200px;
+            font-family: monospace;
+            background-color: rgb(28, 27, 27);
+            color: whitesmoke;
+        }
+        .y iframe{
+            margin: 15px 100px 0px 0px;
+            border: solid rgb(179, 143, 143);
+            border-radius: 20px;
+            box-shadow: 5px 10px 10px gray;
+        }
+        .y img:hover{
+            transform: scale3d(1.1);
+            transition-duration: 2s;
+        }
+        .place h1{
+            background-color: rgb(193, 222, 173);
+            border: dashed rgb(176, 229, 115);
+            border-radius: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+            margin: 30px 10px 0px 10px;
+            text-align: center;
+            
+        }
+        .i{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #fort{
+            /* border: solid; */
+            margin: 80px 0px 0px 100px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px;
+            
+
+        }
+        #fort img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+        .vas h1{
+            margin: 40px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+            
+        }
+        .vas p{
+            /* border: solid; */
+            margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+        }
+        .vas ul{
+            margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        .ak{
+            display: flex;
+            justify-content: space-between;
+            /* gap: 0px; */
+            /* border: solid; */
+
+        }
+        .u h1{
+            margin: 50px 0px 0px 100px;
+            /* border: solid; */
+            font-family: monospace;
+            font-size: 30px;
+        }
+        .u p{
+            /* border: solid; */
+            margin: 10px 0px 00px 40px;
+            font-size: 20px;
+
+        }
+        .u ul{
+             margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        #minar{
+            margin: 80px 100px 0px 100px;
+            box-shadow: 2px 2px 20px rgb(21, 10, 10);
+            border-radius: 20px;
+            
+        }
+        #minar img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+        }
+        .lake{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #hussain{
+              margin: 80px 0px 0px 100px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+        }
+        #hussain img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+        }
+        .lap h1{
+            margin: 70px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .lap p{
+            margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+
+        }
+        .lap ul{
+            margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        .mus{
+            display:flex;
+            justify-content: space-between;
+
+        }
+        .em h1{
+            margin: 50px 0px 0px 100px;
+            /* border: solid; */
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .em p{
+             /* border: solid; */
+            margin: 10px 0px 00px 40px;
+            font-size: 20px;
+
+        }
+        .em ul{
+            margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        #mouse{
+             margin: 80px 100px 0px 100px;
+            box-shadow: 2px 2px 20px rgb(21, 10, 10);
+            border-radius: 20px;
+
+        }
+        #mouse img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+        .mandir{
+            display: flex;
+            justify-content: space-between;
+        }
+        #tem{
+            margin: 80px 0px 0px 100px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+
+        }
+        #tem img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+        .birla h1{
+            margin: 70px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .birla p{
+            margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+
+        }
+        .birla ul{
+             margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        .film{
+            display: flex;
+            justify-content: space-between;
+        }
+        .ram h1{
+            margin: 50px 0px 0px 100px;
+            /* border: solid; */
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .ram p{
+             /* border: solid; */
+            margin: 10px 0px 00px 40px;
+            font-size: 20px;
+
+        }
+        .ram ul{
+             margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        #ji{
+             margin: 80px 100px 0px 100px;
+            box-shadow: 2px 2px 20px rgb(21, 10, 10);
+            border-radius: 20px;
+
+
+        }
+        #ji img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+        .maha{
+            display: flex;
+            justify-content: space-between;
+        }
+        #mahal{
+              margin: 80px 0px 0px 100px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+
+        }
+        #mahal img:hover{
+            transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+        .palace h1{
+            margin: 70px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .palace p{
+             margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+        }
+        .palace ul{
+            margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+
+
+        .maszid{
+            display: flex;
+            justify-content: space-between;
+        }
+        .allah h1{
+             margin: 50px 0px 0px 100px;
+            /* border: solid; */
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .allah p{
+             /* border: solid; */
+            margin: 10px 0px 00px 40px;
+            font-size: 20px;
+        }
+        .allah ul{
+             margin: 20px 50px 0px 100px;
+            font-size: 20px;
+        }
+        #makkah{
+             margin: 60px 100px 0px 100px;
+                        /* box-shadow: 2px 2px 20px rgb(21, 10, 10); */
+             border-radius: 20px;
+        }
+        #makkah img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+        }
+
+        .qu{
+            display: flex;
+            justify-content: space-between;
+        }
+        #sha{
+              margin: 80px 0px 0px 100px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+
+        }
+        #sha img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+        }
+        .tomb h1{
+             margin: 70px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+        }
+        .tomb p{
+             margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+        }
+        .tomb ul{
+                margin: 20px 50px 0px 100px;
+            font-size: 20px;
+        }
+
+        .cheruvu{
+            display: flex;
+            justify-content: space-between;
+        }
+        .durga h1{
+            margin: 50px 0px 0px 100px;
+            /* border: solid; */
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .durga p{
+              /* border: solid; */
+            margin: 10px 0px 00px 40px;
+            font-size: 20px;
+
+        }
+        .durga ul{
+                 margin: 20px 50px 0px 100px;
+            font-size: 20px;
+        }
+        #bridge{
+             margin: 80px 100px 0px 100px;
+            box-shadow: 2px 2px 20px rgb(21, 10, 10);
+            border-radius: 20px;
+        }
+        #bridge img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+
+        }
+
+        .statue{
+            display: flex;
+            justify-content: space-between;
+        }
+        #of{
+             margin: 80px 0px 0px 100px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+        }
+        #of img:hover{
+             transform: scale(1.1);
+            transition-duration: 1s;
+        }
+        .eq h1{
+              margin: 70px 100px 0px 200px;
+            font-family: monospace;
+            font-size: 30px;
+
+        }
+        .eq p{
+              margin: 10px 0px 0px 20px ;
+            font-size: 20px;
+
+        }
+        .eq ul{
+               margin: 20px 50px 0px 100px;
+            font-size: 20px;
+
+        }
+        #p{
+            text-align: center;
+            background-color: rgb(61, 156, 85);
+            border-radius: 30px;
+            margin: 0px 00px 0px 00px;
+            border: dotted rgb(45, 38, 38);
+        }
+        .parks{
+            display: flex;
+            justify-content:space-between;
+            /* border: solid; */
+            /* padding: 0px 0px 0px 00px; */
+            /* gap: 150px; */
+            flex-direction: row;
+
+        }
+        .zoo h1{
+                padding: 0px 0px 0px 70px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+
+
+        }
+        .zoo{
+            padding: 0px 0px 0px 170px ;
+
+        }
+        .zoo img{
+            padding: 0px 0px 0px 0px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+
+        }
+        .zoo ul{
+            padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+        }
+        .front{
+            padding: 0px 40px 0px 0px;
+            /* border: solid; */
+        }
+        .front h1{
+             padding: 0px 200px 0px 0px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+                margin: 20px 0px 20px ;
+        }
+        
+        .front img{
+             /* padding: 20px 200px 10px 0px; */
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+        }
+        .front ul{
+             padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+            border-radius: 20px;
+
+
+        }
+        .lumbi{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        .ni{
+            padding: 0px 0px 0px 170px ;
+
+        }
+        .ni h1{
+            padding: 0px 0px 0px 70px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+        }
+        .ni img{
+                padding: 0px 0px 0px 0px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+        }
+        .ni ul{
+                padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+        }
+        .ntr{
+            padding: 0px 200px 0px 0px;
+
+        }
+        .ntr h1{
+            padding: 0px 200px 0px 50px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+                margin: 20px 0px 20px ;
+
+        }
+        .ntr img{
+             /* padding: 20px 200px 10px 0px; */
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+            
+
+        }
+        /* .ntr img:hover{
+            transform: scale(1.1);
+            transition-duration: 2s;
+        } */
+        .ntr ul{
+             padding: 10px 0px 0px 80px;
+            font-size: 20px;
+            font-family:sans-serif;
+            border-radius: 20px;
+
+        }
+        .gandi{
+            display: flex;
+            justify-content: space-between;
+        }
+        .pet{
+            padding: 0px 0px 0px 170px ;
+        }
+        .pet h1{
+            padding: 0px 0px 0px 40px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+
+        }
+        .pet img{
+               padding: 0px 0px 0px 0px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+
+        }
+        .pet ul{
+            padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+
+        }
+        .snow {
+         padding: 0px 150px 0px 0px;
+        }
+
+        .snow h1{
+             padding: 0px 200px 0px 50px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+                margin: 20px 0px 20px ;
+
+        }
+        .snow img{
+             /* padding: 20px 200px 10px 0px; */
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+
+        }
+        .snow ul{
+             padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+            border-radius: 20px;
+        }
+
+        .water{
+             display: flex;
+            justify-content: space-between;
+
+        }
+        .wonder{
+            padding: 0px 0px 0px 170px ;
+
+        }
+        .wonder h1{
+            padding: 0px 0px 0px 40px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+        }
+        .wonder img{
+            padding: 0px 0px 0px 0px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+
+        }
+        .wonder ul{
+            padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+        }
+        .wild{
+            padding: 0px 100px 0px 0px;
+
+
+        }
+        .wild h1{
+             padding: 0px 200px 0px 50px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+                margin: 20px 0px 20px ;
+        }
+        .wild img{
+             /* padding: 20px 200px 10px 0px; */
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+        }
+        .wild ul{
+            padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+            border-radius: 20px;
+        }
+        .ocean{
+            display: flex;
+            justify-content: space-between;
+        }
+        .sea{
+            padding: 0px 0px 0px 170px ;
+        }
+        .sea h1{
+            padding: 0px 0px 0px 40px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+        }
+        .sea img{
+            padding: 0px 0px 0px 0px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+        }
+        .sea ul{
+             padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+        }
+
+        .jalvihar{
+            padding: 0px 100px 0px 0px;
+        }
+        .jalvihar h1{
+            padding: 0px 200px 0px 50px ;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 25px;
+                margin: 20px 0px 20px ;
+        }
+        .jalvihar img{
+             /* padding: 20px 200px 10px 0px; */
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px;
+            border: solid;
+        }
+        .jalvihar ul{
+            padding: 10px 0px 0px 40px;
+            font-size: 20px;
+            font-family:sans-serif;
+            border-radius: 20px;
+        }
+        .tem h1{
+            background-color: rgba(232, 102, 27, 0.669);
+            border-radius: 30px;
+            border: dashed orangered;
+            text-align: center;
+            font-size: 30px;
+        }
+        /* .nar{
+            display: flex;
+            justify-content: space-between;
+        }
+        .simha img{
+
+        } */
+         .food{
+            display: flex;
+            justify-content: space-between;
+         }
+         .biryani img{
+            
+            margin: 0px 0px 0px 70px;
+            /* border: solid; */
+         }
+         .bir h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+         .haleem{
+            display: flex;
+            justify-content: space-between;
+         }
+         .hal img{
+                        margin: 0px 0px 0px 70px;
+
+         }
+         .leem h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+         .boti{
+             display: flex;
+            justify-content: space-between;
+         }
+         .kabab img{
+            margin: 0px 0px 0px 70px;
+         }
+         .bothi h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+          .chicken{
+             display: flex;
+            justify-content: space-between;
+         }
+         .six img{
+            margin: 0px 0px 0px 70px;
+         }
+         .five h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .pattar{
+             display: flex;
+            justify-content: space-between;
+         }
+         .ka img{
+            margin: 0px 0px 0px 70px;
+         }
+         .gosh h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .paya{
+             display: flex;
+            justify-content: space-between;
+         }
+         .paaya img{
+            margin: 0px 0px 0px 70px;
+         }
+         .paaaya h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .dum{
+             display: flex;
+            justify-content: space-between;
+         }
+         .dam img{
+            margin: 0px 0px 0px 70px;
+         }
+         .dem h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .kema{
+             display: flex;
+            justify-content: space-between;
+         }
+         .keema img{
+            margin: 0px 0px 0px 70px;
+         }
+         .keeema h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .meta{
+             display: flex;
+            justify-content: space-between;
+         }
+         .meeta img{
+            margin: 0px 0px 0px 70px;
+         }
+         .meeeta h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .niha{
+             display: flex;
+            justify-content: space-between;
+         }
+         .niiha img{
+            margin: 0px 0px 0px 70px;
+         }
+         .niiiha h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .luk{
+             display: flex;
+            justify-content: space-between;
+         }
+         .luuk img{
+            margin: 0px 0px 0px 70px;
+         }
+         .luuuk h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .marag{
+             display: flex;
+            justify-content: space-between;
+         }
+         .maarag img{
+            margin: 0px 0px 0px 70px;
+         }
+         .maaarag h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .shem{
+             display: flex;
+            justify-content: space-between;
+         }
+         .sheem img{
+            margin: 0px 0px 0px 70px;
+         }
+         .sheeem h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .idli{
+             display: flex;
+            justify-content: space-between;
+         }
+         .idlii img{
+            margin: 0px 0px 0px 70px;
+         }
+         .idliii h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .dosa{
+             display: flex;
+            justify-content: space-between;
+         }
+         .dosaa img{
+            margin: 0px 0px 0px 70px;
+         }
+         .dosaaa h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .chai{
+             display: flex;
+            justify-content: space-between;
+         }
+         .chaai img{
+            margin: 0px 0px 0px 70px;
+         }
+         .chaaai h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .mirchi{
+             display: flex;
+            justify-content: space-between;
+         }
+         .miirchi img{
+            margin: 0px 0px 0px 70px;
+         }
+         .miiirchi h3{
+            padding: 40px 0px 0px 30px;
+            font-family:Arial, Helvetica, sans-serif;
+         }
+
+         .foot {
+            /* padding: 20px 20px 20px 200px;
+            margin: 10px 40px 40px 50px;
+            border:solid ; */
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(66, 29, 101);
+            border-top-left-radius: 200px;
+            /* gap: 15px; */
+         }
+         .fooot img{
+            padding: 20px 20px 20px 200px;
+            margin: 10px 40px 40px 0px;
+            /* border:solid ; */
+         }
+
+         .fooot h3{
+            /* border: solid; */
+            margin: 0px 330px 0px 90px;
+            /* padding: 10px 0px 20px; */
+
+         }
+
+         .this ul{
+            padding: 30px ;
+            /* border: solid; */
+            margin: 30px 0px 0px 0px ;
+            /* margin-right: 200px; */
+         }
+
+         /* .form h4{
+            margin: 30px 0px 0px 90px;
+         } */
+
+        .form form{
+            /* border: solid; */
+            margin: 50px;
+        }
+
+
+
+        
+
+
+    </style>
+
+</head>
+<body style="background-color:cadetblue">
+    <div class="main">
+        <div class="charminar">
+        <img  src="http://dynamic.tourtravelworld.com/hotspot-images/charminar-hyderabad-1912.jpg"  width="100px" height="150px" alt="" style="border-radius: 20px;">
+        <!-- <h1 style="border: solid; padding: 0px; margin: 0px 0px 0px 10px;">Vtrip</h1> -->
+        </div>
+        <h1>Welcome to Hyderabad</h1>
+
+        <ul>
+            <li><button><a href="#">Home</a></button></li><br>
+            <li><button><a href="www.youtube.com">About us</a></button></li><br>
+            <li><button><a href="#">Login</a></button></li><br>
+            <li><button><a href="#">signin</a></button></li><br>
+        </ul>
+    </div><br><br>
+
+    <div class="image-grid">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Golconda_Fort_005.jpg" alt="Golconda_Fort_005" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Charminar_Hyderabad_1.jpg/1200px-Charminar_Hyderabad_1.jpg" alt="charminar-hyderabad-1912" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Chowmahalla_Palace_01.jpg" alt="Chowmahalla_Palace_01" width="100px" height="100px"style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Qutb_Shahi_Tomb_5.jpg" alt="Qutub Shahi Tombs" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/f2/a7/76/paigah-tombs.jpg?w=1200&h=-1&s=1"  alt="" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://deccanserai.com/wp-content/uploads/2025/01/Deccan-sarai-salar.jpg" alt="Salar Jung Museum"  width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTgSmcuWJ8NXa3VQLLXmTHAs4z4H3vdmWI8VcORBcD4rU4rpUx2SA1Sjg5jbbEjPOXMem_Ll_w5GI0F4d5So4e9bIX5zjpVGOrH72z5peMuUO5TbyE4Lgxi2XNfPcrPtrbw-B0=s1360-w1360-h1020-rw" alt="Birla Mandir" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6); box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://housing.com/news/wp-content/uploads/2024/04/Hussain-Sagar-Lake-Hyderabad-Location-timings-attractions-f.jpg" alt="Hussain-Sagar-Lake"  width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDacz7AOZWHH4QcRfBInPWyCEX7mCUJTyW0kE0HW6eoucZkyNGFgaK6yO4x8rOcoA9FF6LqtC8Qf_916HWbXvqx33yPheWAZXI7aFFE5XdFk0nw7B93szUR0KxgITczDDIl8ftrA=s1360-w1360-h1020-rw" alt="NTR Gardens" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySQPZT0YzGRo6RylNI34grWQKC0ZCzG3QnU21dT90mGbEpz0-v9cj5xj9BruginYs6GcwAXCZF5_2XJFA23WcFq2bslo_2_wqA9TjvF75Th_QZWc93qKBPUk8MU6CV6HCMIJLi=s1360-w1360-h1020-rw" alt="Ramougi Film city" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4HnHJWsNvMs-8RPsS3npkfYhZ35AUou5NJTFBfGKbCwPQirwhUQ_LAzJcarS0mTylMj7WS5m_e5d6OUYxo1-NckNaYgznVAgnrDOndLZ0pb11LXMxOb-w7di5HCA4z_yWCo9e_g=s1360-w1360-h1020-rw" alt="Nehru Zoo Park" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwdX0dWsMpZNRPcW_75mQMOCVvCUAWK-kaCHogYMGTlNGqjLkqX8sS3ntVCsaJ4Lt4F_X4-ajEQ8nt0MtSXtr9gnUMaJAxI9DRL_COJGjJMRo8JIzqwuclKgygXlzSsPhfH4XBB=s1360-w1360-h1020-rw" alt="snow world" width="100px" height="100px" style="border-radius: 5px; box-shadow: 2px 2px 10px rgb(15, 6, 6);">
+    </div><br><br><br><br>
+
+    <div class="info">
+        <div id="con">
+    <p>Hyderabad, the capital of Telangana, is a city filled with history, culture, and innovation.
+         Popularly known as the City of Pearls, it is home to iconic structures like the Charminar, Golconda Fort, and Hussain Sagar Lake.
+          The city is also a paradise for food lovers with its world-famous Hyderabadi Biryani, Haleem, and Irani Chai.
+           From ancient monuments to modern technology parks, from peaceful temples to vibrant markets, Hyderabad offers a rich experience for every traveler.
+            Whether you're here for history, food, culture, shopping, or modern attractions, Hyderabad welcomes you with open arms.</p>
+        </div>
+
+            <div class="home">
+            <img src="https://i.fbcd.co/products/resized/resized-750-500/hyderabad-color-isolated-scr-dab09e4b28f0bdfe7633272de4616951e06322c0f10e65291638f4958fd19409.jpg" alt="hyd"   >
+            </div>
+    </div><br><br>
+
+<div class="h">
+    <h1 >Transportation in Hyderabad &#128644; &#128652; &#128661;</h1></div><br><br>
+
+    <!-- <div class="map"> -->
+        <!-- <h2 id="map">
+             Hyderabad map
+        </h2>
+        <img src="http://www.thisismyindia.com/images/india-maps/hyderabad-city-map.jpg" alt="map" width="250px" height="250px" style="margin: 20px 0px 0px 300px;"> -->
+
+        <div id="port">
+            
+            <!-- <p > We have several ways to survive in hyderabad city. 
+            </p> -->
+            <div class="list">
+            <ul>
+                <li>Taxi (comfortable)</li>
+                <li>Rapido</li>
+                <li>Metro (save time)</li>
+                <li>Bus -TSRTC</li>
+                <li>MMTS local trains</li>
+            </ul>
+            
+            <div class="k">
+            <ul>
+                <a href="https://ltmetro.com/plan-your-trip/" target="_blank">Metro</a>
+                <a href="https://tgsrtc.telangana.gov.in/reservation-booking-service-home" target="_blank">TSRTC</a>
+                <a href="https://www.rapido.bike/Hyderabad/main-page" target="_blank">Rapido</a>
+                <a href="https://www.uber.com/in/en/r/cities/taxi/hyderabad-telangana-in/" target="_blank">uber</a>
+                <a href=""></a>
+            </ul>
+            </div>
+        </div>
+            
+            <div class="y">
+            <!-- <img src=" -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243647.25176871577!2d78.40804555!3d17.4123487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0xae93b78392bafbc2!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1763992869854!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <!-- http://www.thisismyindia.com/images/india-maps/hyderabad-city-map.jpg"   alt="" width="300px" height="350px"> -->
+            </div>
+
+
+    
+        </div>
+    <!-- </div> -->
+    <div class="place">
+        <h1>Places to visit in Hyderabad</h1>
+
+
+    </div>
+
+    <div class="i">
+        
+        <div id="fort">
+        <img src="https://assets-news.housing.com/news/wp-content/uploads/2020/11/02184143/Everything-you-need-to-know-about-Golconda-Fort-FB-1200x700-compressed.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+        </div>
+
+       
+            
+        
+        <div class="vas">
+            <h1><b>
+                Golconda Fort</b>
+            </h1>
+            
+            <p><i>
+                Golconda Fort is one of the most famous historical forts in India, located in Hyderabad. 
+                It was originally built in the 12th century by the Kakatiya dynasty as a mud fort. 
+                Later, it was expanded and rebuilt in stone by the Qutb Shahi kings during the 16th and 17th centuries, becoming a powerful center of trade and military strength.</i>
+            </p>
+            <ul>
+                <li>Nearest metro: Jubilee Hills check post station</li>
+                <li>5.1km from metro station</li>
+                <li>12km distance from MG bus station to Golconda fort</li>
+                
+
+            </ul>
+        </div>
+
+    </div><br><br>
+
+    <div class="ak">
+        <div class="u">
+        <h1><b>Charminar</b></h1>
+        <p><i>
+        Charminar is the most iconic monument of Hyderabad, built in 1591 by Sultan Muhammad Quli Qutb Shah.
+         It was constructed to mark the end of a deadly plague that had affected the city.
+          The name “Charminar” comes from two Urdu words — Char (four) and Minar (towers) — because the structure has four grand minarets, each standing at about 56 meters high.
+          Located in the heart of the Old City</i>
+        </p>
+        <ul>
+            <li>Nearest metro station is MGBS. </li>
+            <li>3.3km distance from MGBS metro station </li>
+            <li>MGBS is the nearest bus station to go charminar .</li>
+        </ul>
+        </div>
+        <div id="minar">
+            <img src="https://i.pinimg.com/originals/bf/bf/55/bfbf5522b178e955d48a4bb5d3d113d9.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+        </div>
+
+    </div>
+
+    <div class="lake">
+        <div id="hussain">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/f8/e1/ce/photo1jpg.jpg?w=900&h=500&s=1" alt="" width="400px" height="300px" style="border-radius: 20px;">
+        </div>
+        <div class="lap">
+            <h1>Hussain-Sagar-Lake</h1>
+
+            <p><i>
+                Hussain Sagar is a historic artificial lake built in 1563 by Ibrahim Quli Qutb Shah,
+                 with the help of a Persian engineer named Hussain Shah Wali, after whom the lake is named. 
+                 The lake was originally created to meet the water needs of Hyderabad and Secunderabad.
+                  Today, Hussain Sagar is one of the most beautiful tourist attractions in the city, famous for the giant monolithic Buddha statue standing on Gibraltar Rock in the middle of the lake.
+                  </i>
+            </p>
+            <ul>
+                <li> nearest metro stations areKhairathabad, Lakdi-ka-pul and Assembly. </li>
+                <li>8.4km distance from MGBS to Hussain Sagar</li>
+                <li>Secunderabad is the nearest bus station to go hussain sagar</li>
+            </ul>
+
+
+        </div>
+
+    </div>
+
+    <div class="mus">
+        <div class="em">
+            <h1>Salar Jung Museum</h1>
+
+            <p><i>
+                Salar Jung Museum is one of India's largest and most famous museums,
+                 located on the banks of the Musi River in Hyderabad. It was officially opened in 1951
+                  and showcases the priceless collection of Nawab Mir Yousuf Ali Khan,
+                   popularly known as Salar Jung III. He spent most of his life collecting rare art,
+                    sculptures, manuscripts, weapons, furniture, and artifacts from around the world.
+                     The museum has over 40,000 items from countries like India, Persia, China, Japan, Europe, Egypt, and America.
+
+            </i>
+            </p>
+            <ul>
+                <li>MGBS is the nearest metro station for salar jung museum</li>
+                <li>1.5km distance from MGBS </li>
+                <li>MGBS is also nearest bus station to salar jung museum</li>
+            </ul>
+
+        </div>
+        <div id="mouse">
+            <img src="https://www.hyderabadtourism.travel/images/v2/header-places/nizam-museum-hyderabad-tourism-entry-fee-timings-holidays-reviews-header.jpg" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+        </div>
+
+    </div>
+
+    <div class="mandir">
+        <div id="tem">
+            <img src="https://i.pinimg.com/originals/51/2a/99/512a9902899ee224e03b4eaf53e76217.jpg" alt="" width="400px" height="300px" style="border-radius: 20px;">
+        
+        </div>
+
+        <div class="birla">
+            <h1>Birla Mandir</h1>
+            <p><i>Birla Mandir is a beautiful Hindu temple located on the Naubat Pahad hill in Hyderabad.
+                 It was built by the Birla Foundation and opened to the public in 1976.
+                  The entire temple is made of white marble brought from Rajasthan, 
+                  which gives it a peaceful and majestic appearance.
+                   The temple is dedicated to Lord Venkateswara (a form of Lord Vishnu) and features carvings inspired by both South Indian and Oriya temple architecture.</i>
+
+            </p>
+            <ul>
+                <li>Lakdi-ka-pul is the nearest metro station</li>
+                <li>3.3km from Lakdi-ka-pul to Birla Mandir</li>
+                <li>6.6km from MGBS to Birla Mandir</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="film">
+        <div class="ram">
+            <h1>Ramoji Film City </h1>
+            <p>
+                <i>
+                    Ramoji Film City is the world’s largest integrated film studio complex, located about 30 km from Hyderabad.
+                     It was established in 1996 by film producer Ramoji Rao and is recognized by the Guinness World Records for its massive size,
+                      covering over 2,000 acres.
+                     The film city is a popular tourist destination and a major filmmaking hub where hundreds of movies,
+                      TV shows, and commercials are shot every year. It has beautifully designed sets such as royal palaces, airports, railway stations,
+                       ancient streets, gardens, and foreign city replicas — all within one location.
+                </i>
+            </p>
+            <ul>
+                <li>Nearesr metro station is LB nagar and Nagol to ramoji-film-city</li>
+                <li>22.2km from LB Nagar to ramoji-film-city</li>
+                <li>32.2km Distance from MGBS </li>
+            </ul>
+
+        </div>
+
+        <div id="ji">
+            <img src="https://buddymantra.com/wp-content/uploads/2018/01/ramoji-film-city.jpg" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+        </div>
+
+    </div>
+
+    <div class="maha">
+        <div id="mahal">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzvnoZVAr_geTXfdroqlgoT0xprDxrGo3KMAcnKYbyfA8xqGbYtvHMF5rthGegVwXe2rYAMlpcA6xGYq1nLDsiGct1gTUoyCP0JjYFoqS4ABPVeZDxirmosHQBzRrGv3WKO0SHXfjWgflUG=s294-w294-h220-n-k-no" alt="" width="400px" height="300px" style="border-radius: 20px;">
+        </div>
+
+        <div class="palace">
+            <h1>
+                Chowmahalla Palace
+            </h1>
+            <p><i>
+                Chowmahalla Palace is one of the finest heritage structures in Hyderabad and served as the official
+                 residence of the Nizams. The word “Chowmahalla” means “Four Palaces,”
+                  referring to the four grand courtyards within the complex. Its construction began in the late 18th 
+                  century during the reign of Nizam Salabat Jung and continued under later Nizams.
+                   The palace is famous for its stunning architecture, a mix of Mughal, Persian, and European styles.
+            </i></p>
+            <ul>
+                <li>Charminar Metro station is the nearest metro station</li>
+                <li>2km away from charminar metro station</li>
+                <li>4.3km from MGBS to Chowmahalla Palace</li>
+            </ul>
+
+        </div>
+        <!--  -->
+
+
+    </div><br><br>
+
+
+    <div class="maszid">
+        <div class="allah">
+            <h1>Makkah Masjid</h1>
+
+            <p><i>
+                Makkah Masjid is one of the oldest and largest mosques in India,located near Charminar in Hyderabad.
+                 Its construction began in 1617 under Sultan Muhammad Qutb Shah and was completed later by Mughal Emperor
+                  Aurangzeb in 1694. The mosque gets its name because the bricks used in its central arch were made
+                   from soil brought all the way from Mecca (Makkah) in Saudi Arabia.
+                 The structure is known for its massive courtyard, grand arches, beautifully carved granite pillars, and peaceful atmosphere.
+            </i></p>
+
+            <ul>
+                <li>Nearest metro station is Charminar metro to Makkah Masjid</li>
+                <li>2km away from Charminar metro station</li>
+                <li>4.5km Distance from MGBS to Makkah masjid</li>
+            </ul>
+        </div>
+
+        <div id="makkah">
+            <div id="makkah">
+            <img src="https://lh3.googleusercontent.com/gpms-cs-s/APRy3c_7k7ubqbp38vnI1KVZJo81a-_3PEXLhcQ7fxj7uvsVTazj41u35D9qQLG_bxnAA2bpbIuqM7mSCd58oObEy_CqZ8pagEO69qByn2Lu121HNcyuzr_hJlIuxa_RZ6Ra5kD-Ucbf=s294-w294-h220-n-k-no" alt="" width="400px" height="300px" style="border-radius:20px ;">
+        </div>
+        </div>
+
+    </div>
+
+    <div class="qu">
+
+        <div id="sha">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_Tr7amth-lptbWCJs3XzszBpFHcdQqFYt01AiWKCApypqW-xYss6HyzHAlY6161YKbCfyXFrV4dbUubMhALSqc-m-IZJMoeSE9s4BU8eneyBu6Ko5MvEbVBPvaJTlxfiHvuWQ6g=s294-w294-h220-n-k-no" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+        </div>
+        <div class="tomb">
+            <h1>
+                Qutub Shahi Tombs
+            </h1>
+            <p><i>
+                The Qutub Shahi Tombs are one of the most important heritage sites in Hyderabad
+                , located close to Golconda Fort. These tombs are the resting place of the rulers of
+                 the Qutub Shahi dynasty, who ruled the region from the 16th to 17th century. The complex includes
+                  more than 30 beautifully designed tombs, mosques, and pavilions.
+                 Built using grey granite and decorated with intricate carvings, the tombs reflect a unique blend of Persian, Pathan, and Indian architectural styles.
+            </i></p>
+            <ul>
+                <li>Nearest metro station is Jubilee check post </li>
+                <li>5.4km distance from metro station to reach Qutub Shahi Tombs</li>
+                <li>10.4km From MGBS to Qutub Shahi Tombs</li>
+            </ul>
+
+        </div>
+
+
+    </div>
+
+    <div class="cheruvu">
+        <div class="durga">
+            <h1>Durgam Cheruvu</h1>
+            <p><i>Durgam Cheruvu, also known as the “Secret Lake,” is a beautiful freshwater lake located near Jubilee Hills
+                 and Hitech City in Hyderabad. It is believed to be over 250 years old and was once a
+                  hidden water source for the Golconda Fort. The lake gets its name because it is surrounded
+                   by ancient rock formations, some estimated to be millions of years old.
+                Today, Durgam Cheruvu has become a popular hangout spot known for its peaceful atmosphere, scenic views, and modern developments.</i></p>
+                
+                <ul>
+                    <li>Nearest metro station is Dhurgam cheruvu metro station</li>
+                    <li>4.2km distance from metro station to bridge</li>
+                    <li>17,5km from MGBS</li>
+                </ul>
+        </div>
+        <div id="bridge">
+            <img src="https://lh3.googleusercontent.com/gpms-cs-s/APRy3c-snTcyvcHzzMAaReQWkR7QN-YlXK0p0NX4a1OlJivQ2mow4ijRML7CoUN7wiDpir3MUWZ_dC8mhAp5gS75zvzZBEQsEkIMMyjL7HNkzy1kunJ3yyIXQ9vU4ikzelFBFbzq7hgG=s294-w294-h220-n-k-no" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+        </div>
+
+
+
+    </div>
+
+    <div class="statue">
+
+        <div id="of">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDn_WvcnFIwXgBKf5L0O9tl1oFJAFO5gsW-nNxqPDn8qax6EA8tPbgcD5V6yHZInhmKj-gDvN0fwfhaixXZMy3CxevPXpMgYZulXiLp0SV9nap1sm86_MOZCsJl3VpD4cZ0wyj35ij7ag=s1360-w1360-h1020-rw" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+        </div>
+
+        <div class="eq">
+            <h1><b>Statue Of Equality</b></h1>
+            <p><i>
+                The Statue of Equality, also known as the Ramanuja Statue, is a grand monument located at Muchintal near Hyderabad.
+                 It was inaugurated in 2022 and stands 216 feet tall, making it one of the tallest metallic statues in the world.
+                  The statue honors Sri Ramanujacharya, an 11th-century Hindu philosopher and social reformer who preached equality,
+                   compassion, and unity among all people.The statue is made of panchaloha (a mix of five metals) and is surrounded by beautiful landscaped gardens, fountains, meditation halls, and cultural exhibits.
+            </i></p>
+            <ul>
+                <li>There is no nearest metro station. because This place is located in out of the city</li>
+                <li>29.7km distance from MGBS to Statue of Equaliti</li>
+                <li>We can also choose the MGBS metro station </li>
+            </ul>
+
+
+        </div>
+
+    </div><br><br><br>
+
+
+
+
+    <h1 id="p">Parks to visit in Hyderabad</h1><br><br><br>
+
+    <div class="parks">
+        <div class="zoo">
+            <h1  >Nehru Zoological Park</h1>
+               <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzht_XFQFpmygvmWYO-93i1gqFBg0F_SLZy2Guu7q8xHB8adW1DyWN1iocyNsaorRYhMfXuIemCGB0gIGRbYzj-CuQvkWS1r91WMy5Kg-t9nEuW6snQHLSI7F3PwQ0rJkAnsZPvug=s1360-w1360-h1020-rw" alt="zoo"  width="400px" height="300px" style="border-radius: 30px; ">
+            
+               
+               <ul>
+                <li>Nearest metro: Gandhi Bhavan </li>
+                <li>7.4km away from MGBS</li>
+
+
+               </ul>
+            
+
+        </div>
+        <div class="front">
+            
+            <h1 style="padding: ;">Lake Front Park , Hussain Sagar</h1>
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzMYZyb4ai4CezwNQvYvdBSMA2CY6xwMiHAjLvFvo0CE4xv4ykuRCUSEFLA9Gs2-YJY1y7Ov2IuvDSkR72JM2YV17bvTl-cPcrOD0Q3OWhy2lQQr_YvtyKFSLjzi9pK82QZsqhj6Q=s1360-w1360-h1020-rw" alt="" width="390px" height="300px">
+            <ul>
+                <li>Nearest metro:Khairathabad </li>
+                <li>7.3km away from MGBS</li>
+            </ul>
+
+        </div>
+
+    </div><br><br>
+
+    <div class="lumbi">
+        <div class="ni">
+            <h1>Lumbini Park</h1>
+            <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/68000/68404-Lumbini-Park.jpg?impolicy=fcrop&w=1040&h=580&q=mediumHigh" alt="lumbini" width="400px" height="300px" style="border-radius: 20px; border: solid;">
+
+            <ul>
+                <!-- <li>Lumbini Park Hyderabad: Discover Serene SanctuaryLumbini Park is located at Tank Bund, Opposite the Secretariat in Hyderabad. Its full address is Tank Bund, Hyderabad - 500080</li> -->
+                <li>Nearest metro: RTC X road</li>
+                <li>4.9km From MGBS to lumbini park</li>
+            </ul>
+            
+
+        </div>
+        <div class="ntr">
+            <h1>NTR Gardens</h1>
+            <img src="https://www.mapsofindia.com/ci-moi-images/my-india/NTR-Gardens-Hyderabad.jpg" alt="ntr gardens" width="400px" height="300px" style="border-radius: 20px;">
+            
+            <ul>
+                <li>Nearest metro: RTC X road</li>
+                <li>5km from MGBS to NTR Gardens</li>
+            </ul>
+        </div>
+
+    </div><br><br>
+
+    <div class="gandi">
+        <div class="pet">
+            <h1>Gandipet Landscape Park</h1>
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwXIb-PAxdS158WdulP30Irnf3ZEk8sSb-p8IPzNf_3DjbgWRGBqYk71H3u5_08k19PWBqwVAOFdzfJe1ABNGg8EIxSzYpBgVI92E2iVPNwWEDCE64vv018WzV_kCM7WlbaMBGo=s1360-w1360-h1020-rw" alt="gandipet landspace park" width="400px" height="300px" style="border-radius: 20px;">
+             
+            <ul>
+                <li>Nearest metro:Gachibowli metro station </li>
+                <li>22km distance from MGBS to park</li>
+            </ul>
+        </div>
+
+        <div class="snow">
+            <h1>Snow World</h1>
+
+            <img src="https://ourbetterclass.com/wp-content/uploads/2023/05/snow-world-hyderabad-entry-ticket-cost.jpg" alt="Snow World" width="400px" height="300px" style="border-radius: 20px;">
+
+            <ul>
+                <li>Nearest metro:Narayanguda metro station</li>
+                <li>6km distance from MGBS to snow world</li>
+            </ul>
+
+        </div>
+
+    </div><br><br>
+
+    <div class="water">
+
+        <div class="wonder">
+            <h1>Wonderla water park</h1>
+
+            <img src="https://i.ytimg.com/vi/Nj2R1v_Z2F4/maxresdefault.jpg" alt="Wonderla water park" width="400px" height="300px" style="border-radius: 20px;">
+
+            <ul>
+                <li>Nearest metro: There is no metro near Wonderla </li>
+                <li>35-40km distance from MGBS to Wonderla </li>
+                <li>You can go by own vechile or uber</li>
+            </ul>
+
+        </div>
+
+        <div class="wild">
+            <h1>Wild Water  Park</h1>
+            <img src="https://www.hyderabadtourism.travel/images/tourist-places/wild-waters-shankarpalli-hyderabad/wild-waters-shankarpalli-hyderabad-india-tourism-photo-gallery.jpg" alt="" width="400px" height="300px" style="border-radius: 20px;">
+
+            <ul>
+                <li>Nearest metro: There is no metro near Wonderla</li>
+                <li>55.3km distance from MGBS to Wild water park</li>
+                <li>You can go by own vechile or uber</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="ocean">
+
+        <div class="sea">
+            <h1>Ocean Park</h1>
+            <img src="https://hyderabadtourism.co.in/wp-content/uploads/2024/02/Ocean-Park-Hyderabad.webp" alt="Ocean Park" width="400px" height="300px" style="border-radius: 20px;">
+
+            <ul>
+                <li>Nearest metro: There is no metro near Wonderla</li>
+                <li>44km from MGBS to Ocean Park</li>
+                
+            </ul>
+
+        </div>
+         <div class="jalvihar">
+
+            <h1>Jalvihar Water Park</h1>
+
+            <img src="https://www.ewsholidays.com/wp-content/uploads/2022/02/Jalavihar-WaterPark-Hyderabad-Telangana-India-900-500.jpg" alt="" width="400px" height="300px" style="border-radius: 20px;">
+            <ul>
+                <li>Nearest metro: There is no metro near Wonderla</li>
+                <li>10.1km from MGBS to Jalvihar water park</li>
+            </ul>
+
+         </div>
+
+       
+
+    </div><br><br>
+
+    <div class="tem"><h1>Food to try </h1></div><br><br><br>
+
+    <!-- <div style="border: solid; margin: 0px 0px 0px 0px;"> -->
+    <h3 style="margin: 0px 400px 0px 300px; text-align: left; background-color: rgb(23, 23, 23); color: white; border-radius: 10px; padding: 30px 30px 30px 30px;">Hyderabadi food is more than just a cuisine—it’s a celebration of culture, history, and flavor. From aromatic biryanis to creamy haleem and rich kebabs, every dish reflects the legacy of the Nizams and the spirit of the city. The spices don’t just add heat, they tell stories; the food doesn’t just fill the stomach, it touches the soul. Whether it’s a cup of Irani chai in the Old City or a royal feast at a traditional restaurant, Hyderabad offers a taste that stays with you long after the journey ends.</h3><br><br>
+<!-- </div> -->
+
+    <h1 style="padding: 10px 10px 0px 90px;"> <b>Hyderabadi Biriyani- Food at its Best in Hyderabad</b></h1>
+
+
+
+    <div class="food">
+
+        <div class="biryani">
+
+            <img src="https://swatisani.net/kitchen/wp-content/uploads/2015/10/IMG_9526.jpg" alt="" width="400px" height="300px" style="border-radius:  10px;">
+
+        </div>
+
+        <div class="bir">
+
+            <h3><i>Hyderabadi Biryani is one of India’s most famous and flavorful biryanis, known for its rich aroma, long-grain basmati rice, and spicy marinated meat. Cooked using the traditional dum method, it blends Mughlai and Telugu culinary styles. It’s considered a must-try dish for anyone visiting Hyderabad.</i></h3>
+             <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are many famous resturante to taste Biryani. </h4>
+
+       
+        </div>
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Hyderabadi Haleem- Best Food in Hyderabad</b></h1>
+
+    <div class="haleem">
+
+        <div class="hal">
+            <img src="https://i.ytimg.com/vi/4yhFuCQTn7Y/maxresdefault.jpg" alt="" width="400px" height="300px"  style="border-radius: 10px;">
+        
+        </div>
+
+        <div class="leem">
+
+            <h3><i>Hyderabadi Haleem is one of the most famous dishes of Hyderabad, known for its rich, creamy texture and slow-cooked flavor. Traditionally prepared during Ramadan, it blends meat, lentils, wheat, and spices cooked for hours in a large pot. It is a must-try dish in Hyderabad, especially from places like Pista House, Shah Ghouse, and Café Bahar.</i></h3>
+              
+            <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">Pista house Haleem is the best to eat.</h4>
+        </div>
+
+
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Boti Kebab- Finest Taste in Hyderabad</b></h1>
+
+    <div class="boti">
+
+       <div class="kabab">
+
+        <img src="https://www.holidify.com/blog/wp-content/uploads/2016/08/boti-keba.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="bothi">
+
+        <h3><i>Boti Kebab is a flavorful Hyderabadi delicacy made from tender pieces of marinated meat grilled to perfection. Known for its smoky aroma and juicy texture, it offers a rich blend of spices that reflects the city’s royal culinary heritage. It’s a must-try for meat lovers exploring the authentic taste of Hyderabad</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some famouse streets to tste Boti kabab.</h4>
+       </div>
+        
+
+    </div><br><br>
+         
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Hyderabadi Chicken 65</b></h1>
+    <div class="chicken">
+
+       <div class="six">
+
+        <img src="https://www.yummyoyummy.com/wp-content/uploads/2017/12/Chicken-65.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="five">
+
+        <h3><i>Hyderabadi Chicken 65 is a spicy, crispy fried chicken dish known for its bold flavors and unique blend of local spices. Often served with mint chutney and onions, it offers a perfect balance of heat, tang, and crunch. It’s a popular street-style favorite and a must-try snack for spice lovers visiting Hyderabad.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are many famous resturante to taste chucken 65.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Pathar Ka Gosht</b></h1>
+    <div class="pattar">
+
+       <div class="ka">
+
+        <img src="https://i.ytimg.com/vi/_4eb8zbp0NQ/maxresdefault.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="gosh">
+
+        <h3><i>Pattar ka Gosht is a famous Hyderabadi delicacy where tender pieces of mutton are slow-cooked on a hot granite stone slab (pattar). This traditional cooking style gives the meat a smoky flavor and soft, melt-in-the-mouth texture while being seasoned with aromatic spices. It’s a unique dish found mainly at food festivals, Old City stalls, and special Hyderabadi events, making it a must-try for meat lovers looking for an authentic taste of Hyderabad.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are many famous resturante to taste Pattar ka gosh.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Paaya</b></h1>
+    <div class="paya">
+
+       <div class="paaya">
+
+        <img src="https://i.ytimg.com/vi/jmhOiVAmKfA/maxresdefault.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="paaaya">
+
+        <h3><i>Paya is a traditional Hyderabadi delicacy made by slow-cooking goat trotters in a rich, flavorful broth infused with spices. Known for its soft texture and deep, aromatic taste, it’s often enjoyed with naan, rumali roti, or rice, especially during winter and festive seasons. Popular in Old City eateries and classic Hyderabadi restaurants, Paya is a must-try dish for those who love authentic, traditional Mughlai flavors in Hyderabad.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are many famous resturante to taste paya.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Dum Pukht</b></h1>
+    <div class="dum">
+
+       <div class="dam">
+
+        <img src="https://www.holidify.com/images/cmsuploads/compressed/hqdefault_20190421132442.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="dem">
+
+        <h3><i>Dum Pukht is a traditional slow-cooking method popular in Hyderabad, where meat, rice, or vegetables are sealed and cooked over a low flame to retain flavor, aroma, and tenderness. This technique dates back to the royal kitchens of the Nizams and is famous for creating rich, aromatic dishes like Hyderabadi Biryani and Dum Ka Murgh. Hyderabad’s culinary scene still preserves this royal cooking style, making Dum Pukht dishes a must-try for food lovers seeking authentic Nawabi flavors.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are many famous resturante to taste Dum Pukht.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Keema Samosa</b></h1>
+    <div class="kema">
+
+       <div class="keema">
+
+        <img src="https://tse3.mm.bing.net/th/id/OIP.bbbmlrufhgOd3GV28tURMQHaE7?pid=Api&P=0&h=180" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="keeema">
+
+        <h3><i>Keema Samosa is a popular Hyderabadi snack filled with spicy, minced meat encased in a crispy, golden pastry. Known for its rich flavor and crunchy texture, it’s especially famous during Ramadan and can be found in many Old City stalls and traditional eateries. It’s a perfect snack for meat lovers wanting a quick and authentic taste of Hyderabad.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Keema Samosa.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Double ka Meetha</b></h1>
+    <div class="meta">
+
+       <div class="meeta">
+
+        <img src="https://www.holidify.com/blog/wp-content/uploads/2016/08/double-ka-meetha-recipe.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="meeeta">
+
+        <h3><i>Double Ka Meetha is a traditional Hyderabadi dessert made from fried bread slices soaked in flavored milk, sugar syrup, ghee, and garnished with dry fruits. Known for its rich, soft, and sweet taste, it is often served at weddings, festivals, and royal Hyderabadi feasts. This Mughlai-inspired dessert is a must-try for anyone wanting to experience the authentic sweetness of Hyderabad..</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Double ka meetha.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Nihari</b></h1>
+    <div class="niha">
+
+       <div class="niiha">
+
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2024/03/nihari-recipe-500x500.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="niiiha">
+
+        <h3><i>Nihari is a rich, slow-cooked meat stew known for its deep flavor and thick, aromatic gravy. Traditionally prepared overnight, it is often enjoyed as a hearty breakfast dish with naan or soft khamiri roti. In Hyderabad, Nihari is especially popular in Old City eateries and Ramzan food streets, making it a must-try for fans of traditional Mughlai and Nawabi cuisine.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Double ka meetha.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Lukhmi</b></h1>
+    <div class="luk">
+
+       <div class="luuk">
+
+        <img src="https://www.trawell.in/blog/wp-content/uploads/2018/11/Lukhmi.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="luuuk">
+
+        <h3><i>Nihari is a rich, slow-cooked meat stew known for its deep flavor and thick, aromatic gravy. Traditionally prepared overnight, it is often enjoyed as a hearty breakfast dish with naan or soft khamiri roti. In Hyderabad, Nihari is especially popular in Old City eateries and Ramzan food streets, making it a must-try for fans of traditional Mughlai and Nawabi cuisine</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Double ka meetha.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b> Hyderabadi Marag</b></h1>
+    <div class="marag">
+
+       <div class="maarag">
+
+        <img src="https://i.ytimg.com/vi/yNyZYabh94Y/maxresdefault.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="maaarag">
+
+        <h3><i>Hyderabadi Marag is a mildly spiced mutton soup known for its rich, aromatic flavor and light, creamy texture. Often served as a starter at weddings and traditional feasts, it is made by slow-cooking tender lamb with spices, ghee, and herbs. Marag is a unique Hyderabadi delicacy that combines comfort with royal Mughlai taste, making it a must-try for visitors.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Hyderabadi Marag.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Sheermal</b></h1>
+    <div class="shem">
+
+       <div class="sheem">
+
+        <img src="https://floweraura-blog-img.s3.ap-south-1.amazonaws.com/cake-blog-23/sheermal-food-in-hyderabad.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="sheeem">
+
+        <h3><i>Sheermal is a soft, mildly sweet traditional flatbread made with flour, milk, saffron, and ghee. Originating from Persian and Mughlai cuisine, it is often enjoyed in Hyderabad with rich dishes like Nihari, Marag, or kebabs. Its slightly sweet flavor and buttery texture make it a perfect accompaniment to royal Hyderabadi meals.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Sheermal.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Idli</b></h1>
+    <div class="idli">
+
+       <div class="idlii">
+
+        <img src="https://boldoutline.in/wp-content/uploads/2020/01/web-cover-57.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="idliii">
+
+        <h3><i>Idli is a soft, steamed South Indian breakfast made from fermented rice and lentil batter. It is light, healthy, and easy to digest, usually served with chutney, sambar, or spicy podi. Idli is widely enjoyed across Hyderabad and is a favorite morning meal for people looking for a simple yet fulfilling traditional dish.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Idli.</h4>
+       </div>
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Dosa</b></h1>
+    <div class="dosa">
+
+       <div class="dosaa">
+
+        <img src="https://media.cntraveller.in/wp-content/uploads/2020/05/dosa-recipes-1366x768.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="dosaaa">
+
+        <h3><i>Dosa is a thin, crispy South Indian crepe made from fermented rice and lentil batter, often served with chutney, sambar, or masala filling. Known for its light texture and delicious flavor, it is a popular breakfast and dinner dish across Hyderabad. From plain dosa to masala, ghee roast, and set dosa, it offers a perfect blend of taste and tradition for food lovers.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some streets to taste Dosa.</h4>
+       </div>
+
+
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Iranian Chai</b></h1>
+    <div class="chai">
+
+       <div class="chaai">
+
+        <img src="https://curlytales.com/wp-content/uploads/2025/05/irani-chai-spot.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="chaaai">
+
+        <h3><i>Iranian Chai is a popular Hyderabadi tea known for its thick, creamy texture and aromatic flavor, often made with slow-brewed tea, milk, and a hint of sweetness. Served in iconic Irani cafés across the city, it is often enjoyed with Osmania biscuits, samosas, or brun maska. A cup of Iranian Chai is more than just a drink—it's a classic part of Hyderabad’s culture and café heritage.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some cafe's to drink Irani Chai.</h4>
+       </div>
+
+
+        
+
+    </div><br><br>
+
+    <h1 style="padding: 10px 10px 0px 90px;"><b>Mirchi Bajji</b></h1>
+    <div class="mirchi">
+
+       <div class="miirchi">
+
+        <img src="https://floweraura-blog-img.s3.ap-south-1.amazonaws.com/cake-blog-23/mirchi-bajji-food-in-hyderabad.jpg" alt="" width="400px" height="300px" style="border-radius: 10px;">
+
+
+       </div>
+       <div class="miiirchi">
+
+        <h3><i>Mirchi Bajji is a popular Hyderabadi street snack made from large green chilies stuffed or lightly seasoned, dipped in gram flour batter, and deep-fried until crispy. Despite its spicy look, it often has a mild heat and is served with chutney, onions, or lemon. Whether enjoyed at roadside stalls or iconic Old City spots, Mirchi Bajji is a must-try snack for anyone exploring Hyderabad’s street food culture.</i></h3>
+        
+        <h4 style="padding: 20px 0px 0px 80px; font-size: 20px;">There are some strsst's to drink Mirchi Bajji.</h4>
+       </div>
+
+
+        
+
+    </div><br><br>
+
+    <footer >
+
+        <div class="foot">
+            <div class="fooot">
+            <img src="https://shanghai.lps-china.com/wp-content/uploads/sites/2/2019/11/Italia_Lisa_Vtrip-for-Solo-Italian-Logo.jpg" alt="" width="50px" height="30px">
+
+            <h3>This website provides travel information about Hyderabad, including famous places, food, culture, and history.
+                @ 2025 All Rights Reserved. | Developed by [Vasanth]</h3>
+            </div>
+
+            <div class="this">
+
+                <ul>
+                    <li>This helps you to travell alone.</li>
+                    <li>This web developped to provide info.</li>
+                    <li>This web tell's about Hyderabad.</li>
+                    <li>You can survive using his web.</li>
+                </ul>
+
+                
+                
+                
+                
+
+            </div>
+
+            
+
+            <div class="form">
+
+
+                <form>
+
+                    <label for="" style="margin: 0px 0px 0px 20px;">User Information</label><br>
+
+                <label for="name"></label>
+                <input type="text" id="name" placeholder="name " required><br><br>
+                <label for="email"></label>
+                <input type="email"  id="email" placeholder="email" required><br><br>
+                <label for="tell"></label>
+                <input type="number"  id="tell" placeholder="mobile" required maxlength="10"><br><br>
+                <lable for="submit"></lable>
+       <input type="submit" value="submit"><br><br>
+                
+            
+            </form>
+
+
+                
+
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+<!-- 
+    <div class="nar">
+
+        <div class="simha">
+
+        <img src="https://www.trawell.in/admin/images/upload/076340365Yadagirigutta_Temple_Main.jpg" alt="" width="350px" height="250px" style="border-radius: 20px;">
+        </div>
+
+        <div class="nara">
+            <h3>The Sri Lakshmi Narasimha Swamy Temple, commonly known as the Narasimha Swamy Temple, is located in Yadagirigutta in the Yadadri-Bhuvanagiri district of Telangana. It is a famous Hindu pilgrimage site dedicated to Lord Narasimha, an incarnation of Lord Vishnu. The temple is considered sacred because it is believed that Lord Narasimha appeared before Yada Rishi at this very place and manifested in five forms, making it known as the Pancha Narasimha Kshetram. Built on a small hill, the temple has a cave-like sanctum and showcases stunning traditional architecture. In recent years</h3>
+
+        </div>
+
+        <div class="bhuv">
+
+            <img src="https://lh5.googleusercontent.com/p/AF1QipOXccY_NnwfkMzk6GcYcAgxPVq3ratrTmj9cCxt=w1080-k-no" alt="" width="350px" height="250px" style="border-radius: 20px;">
+
+
+        </div>
+
+
+    </div> -->
+
+
+
+    
+
+
+
+
+   
+
+
+
+    
+</body>
+</html>
